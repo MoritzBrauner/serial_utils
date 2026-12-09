@@ -1,0 +1,11 @@
+{
+  "name": "serial_utils",
+  "version": "1.0.0",
+  "description": "Kurzaufrufe für Serial.print/println und eine einheitliche Startausgabe (ESP32)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MoritzBrauner/serial_utils.git"
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
